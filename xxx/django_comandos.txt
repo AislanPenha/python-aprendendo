@@ -1,0 +1,9 @@
+mkdir ola_django
+cd ola_django
+python -m venv venv
+. venv/bin/activate
+pip freeze
+django-admin startproject aislan_django .
+python manage.py runserver
+deactivate
+

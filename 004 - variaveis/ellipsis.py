@@ -1,0 +1,3 @@
+# Ellipsis (...) é um objeto especial em Python que pode ser usado como um marcador de posição para indicar que algo ainda não foi implementado ou definido. Ele é frequentemente utilizado em situações onde o código ainda está em desenvolvimento ou quando se deseja indicar que uma parte do código precisa ser preenchida posteriormente.
+
+imc = ...
