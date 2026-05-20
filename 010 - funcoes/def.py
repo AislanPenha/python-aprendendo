@@ -1,5 +1,5 @@
 
-# nome e idade (parâmetros) e os valores são arugmentos
+# nome e idade (parâmetros) e os valores são argumentos
 # por padrão as funçoes retornan None
 def imprimir(nome, idade):
     print(f'Seu nome é {nome} e tem {idade} anos')
